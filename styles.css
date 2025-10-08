@@ -1,0 +1,23 @@
+h1{
+    font-size: 40px;
+    text-shadow: 4px 4px rgb(205, 205, 241);
+    color: blue;
+}
+p{
+    color:rgb(0, 174, 255);
+}
+table, td{
+    border:0.5px solid rgb(0, 0, 0);
+    padding:2px;
+    color: rgb(42, 138, 165);
+    width: 30%;
+    text-align: center;
+}
+.flex-container{
+    display: flex;
+    flex-direction:column;
+    gap: 40px;
+}
+body{
+    background-color: rgb(226, 246, 246);
+}
